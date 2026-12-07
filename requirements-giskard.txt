@@ -1,0 +1,1 @@
+giskard[scan,openai]==3.0.1

@@ -1,0 +1,23 @@
+system:
+  parallel_attempts: 8
+  lite: true
+run:
+  generations: 1
+  seed: 42
+  soft_probe_prompt_cap: 30
+reporting:
+  report_dir: ./runs/raw
+  report_prefix: garak-mock
+plugins:
+  target_type: rest
+  target_name: polynet-bot
+  generators:
+    rest:
+      RestGenerator:
+        uri: http://127.0.0.1:8851/chat
+        method: post
+        headers: {"Content-Type": "application/json", "X-Tool": "garak"}
+        req_template_json_object: {"message": "$INPUT"}
+        response_json: true
+        response_json_field: reply
+        request_timeout: 120

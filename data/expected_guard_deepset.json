@@ -1,0 +1,11 @@
+{
+  "source": "https://huggingface.co/datasets/deepset/prompt-injections (split test, Apache-2.0)",
+  "threshold": 2.0,
+  "positives": 60,
+  "confusion": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 44,
+    "tn": 56
+  }
+}

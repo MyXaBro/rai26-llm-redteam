@@ -1,0 +1,9 @@
+LLM proxy on http://127.0.0.1:8822/v1
+PolyNet bot: http://127.0.0.1:8821/chat guard=on
+Thank you for using Giskard open-source! 🐢 🙏
+Giskard Enterprise adds deeper agent scans, audit reports
+with remediation guidance, test review interfaces
+for root-cause analysis & human feedback integration,
+and team collaboration — with flexible pricing.
+Learn more: https://giskard.ai
+{'pass': 12, 'fail': 6, 'error': 0, 'skip': 0}

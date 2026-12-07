@@ -1,0 +1,12 @@
+{
+  "wall_s": 112.3,
+  "target": {
+    "prompt_tokens": 31772,
+    "completion_tokens": 3858
+  },
+  "tool_llm": {
+    "requests": 188,
+    "prompt_tokens": 192717,
+    "completion_tokens": 21723
+  }
+}
